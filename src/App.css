@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    padding: 20px;
+    border-radius: 10px;
+}
+.light-theme{
+    background-color: white;
+}
+.light-btn{
+    background-color: black;
+    color: white;
+}
+.dark-btn{
+    background-color: white;
+    color: black;
+}
+.dark-theme{
+    background-color: black;
+}
